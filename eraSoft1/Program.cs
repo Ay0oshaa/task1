@@ -1,0 +1,10 @@
+﻿Console.WriteLine("Number of large carpets : ");
+int LNum = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Number of small carpets : ");
+int sNum = Convert.ToInt32(Console.ReadLine());
+int cost = (LNum * 35) + (sNum * 25);
+Console.WriteLine($"the cost = {cost} ");
+double tax = Convert.ToDouble(cost) * 6 / 100;
+Console.WriteLine($"the tax = {tax} %");
+double total = Convert.ToDouble(cost) + tax;
+Console.WriteLine($"the total estimate = {total}");
